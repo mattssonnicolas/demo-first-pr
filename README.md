@@ -1,15 +1,15 @@
 # demo-first-pr
 
-A sampl project for learning the GitHub pull request workflow.
+A sample project for learning the GitHub pull request workflow.
 
-## Instalation
+## Installation
 
-Clone the repo and install dependancies:
+Clone the repo and install dependencies:
 
 ```bash
 git clone https://github.com/mattssonnicolas/demo-first-pr.git
 cd demo-first-pr
-npm instal
+npm install
 ```
 
 ## Usage
@@ -20,6 +20,6 @@ Run the app:
 node index.js
 ```
 
-## Contribuiting
+## Contributing
 
-Pull requests are welcom!
+Pull requests are welcome!
